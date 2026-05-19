@@ -4,13 +4,6 @@ An enterprise-grade, decoupled multi-tier microservice architecture that integra
 
 ---
 
-## Authors & Contributions
-* **LUCKY VERMA** — Frontend Presentation Layer, Axios Service Mapping, Component State Lifecycle, & Tailwind Dashboard Layout.
-* **SMRITI JAISWAL** — Backend Infrastructure, Distributed Routing, Schema Architecture, Python RAG Engine, & NLP Pipelines.
-
-
----
-
 ## Technical Stack Topology
 
 ### Frontend (Presentation Tier) — Port 3000
