@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling and modern background setup */
+body {
+  background-color: #f8fafc;
+  font-family: 'Inter', system-ui, sans-serif;
+}
